@@ -1,0 +1,70 @@
+Colegio Carmelitano del Valle
+Versión estática para GitHub Pages
+================================
+
+Contenido de esta carpeta
+-------------------------
+index.html          Página principal (todo el sitio en una sola página)
+styles.css          Diseño y responsividad
+script.js           Menú móvil, visor de galería y nieve opcional
+*.svg               Imágenes ilustrativas (hero, niveles, noticias y galería)
+LEEME.txt           Este archivo
+
+Hay una sola carpeta y no hay subcarpetas. Todos los archivos necesarios están
+en el mismo nivel; index.html usa rutas relativas (styles.css, script.js y los
+.svg).
+
+Cómo publicarla en GitHub
+-------------------------
+1. Crea un repositorio público en GitHub (por ejemplo, colegio-carmelitano).
+2. Sube el CONTENIDO de esta carpeta a la raíz del repositorio:
+   index.html, styles.css, script.js, los .svg y LEEME.txt.
+   No subas la carpeta como una subcarpeta si quieres que la página quede en
+   la raíz; si la subes como carpeta, la URL será .../carpeta/.
+3. Ve a Settings > Pages.
+4. En "Build and deployment", elige Source: Deploy from a branch.
+5. Selecciona Branch: main (o la rama que uses) y carpeta: / (root).
+   Si subiste los archivos dentro de una carpeta, selecciona esa carpeta.
+6. Pulsa Save. Espera unos segundos o minutos y abre la URL que GitHub
+   muestra, por ejemplo:
+   https://usuario.github.io/nombre-del-repo/
+
+No hace falta npm, Node, build ni base de datos para esta versión estática.
+
+Limitaciones importantes
+-----------------------
+- Es una captura estática del sitio. No incluye login, panel administrativo,
+  base de datos, API, buscador dinámico ni envío de formularios.
+- La aplicación completa es un proyecto Next.js con servidor y PostgreSQL.
+  GitHub Pages solo sirve archivos estáticos y no puede ejecutarla.
+- Las noticias y actividades están vacías porque no hay contenido publicado
+  en esta versión estática.
+- Las imágenes de la galería son ilustraciones, no fotografías de estudiantes
+  ni de instalaciones reales. Publicar fotos reales requiere derechos y
+  autorizaciones institucionales.
+- El contenido institucional debe seguir bajo revisión de la coordinadora.
+
+Seguridad al subir
+------------------
+- No subas .env.local, data/, .next/ ni node_modules/.
+- No incluyas contraseñas, SESSION_SECRET ni otras claves.
+- Revisa que la carpeta subida contenga solo archivos necesarios para la
+  página estática.
+
+Para la aplicación completa
+---------------------------
+Ejecuta localmente con Node.js 20+:
+
+  npm install
+  cp .env.example .env.local
+  # Genera SESSION_SECRET con al menos 32 caracteres
+  npm run db:migrate
+  npm run db:seed
+  ADMIN_EMAIL=admin@example.edu.co ADMIN_NAME='Administrador institucional' ADMIN_PASSWORD='tu-password' npm run create-admin
+  npm run dev
+
+Abre http://localhost:3000. El panel está en http://localhost:3000/admin/login.
+
+Para producción necesitas un host con Node/Next y PostgreSQL gestionado,
+HTTPS, respaldos y una revisión de seguridad. Este repositorio no incluye
+despliegue ni CI/CD.

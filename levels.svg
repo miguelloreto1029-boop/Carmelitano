@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="levels-title levels-desc">
+  <title id="levels-title">Ruta de nivelación educativa</title>
+  <desc id="levels-desc">Dos niveles representados por dos arcos escalonados: básica y secundaria de 6 a 9 grado, y media académica de 10 a 11.</desc>
+  <defs>
+    <linearGradient id="lvNavy" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b4356"/>
+      <stop offset="1" stop-color="#0d2835"/>
+    </linearGradient>
+    <linearGradient id="lvGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d7b47d"/>
+      <stop offset="1" stop-color="#b5894e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="#f3ecdf"/>
+  <circle cx="980" cy="170" r="130" fill="#d8b884" opacity=".3"/>
+  <path d="M0 610H1200V800H0Z" fill="#e7dccb"/>
+  <g>
+    <path d="M170 640c0-120 90-220 200-220s200 100 200 220v140H170Z" fill="url(#lvNavy)"/>
+    <path d="M210 640V500c0-70 56-126 126-126s126 56 126 126v140" fill="none" stroke="#d8bd92" stroke-width="8"/>
+    <rect x="150" y="640" width="460" height="34" rx="4" fill="url(#lvGold)"/>
+    <text x="370" y="565" text-anchor="middle" font-family="Georgia, serif" font-size="74" font-weight="700" fill="#f6ecdb">6–9</text>
+    <text x="370" y="604" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#e8dcc7">Básica y secundaria</text>
+  </g>
+  <g>
+    <path d="M730 640c0-150 120-270 270-270s270 120 270 270v140H730Z" fill="url(#lvNavy)"/>
+    <path d="M780 640V490c0-88 98-160 220-160s220 72 220 160v150" fill="none" stroke="#d8bd92" stroke-width="8"/>
+    <rect x="710" y="640" width="740" height="34" rx="4" fill="url(#lvGold)"/>
+    <text x="1000" y="545" text-anchor="middle" font-family="Georgia, serif" font-size="74" font-weight="700" fill="#f6ecdb">10–11</text>
+    <text x="1000" y="584" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#e8dcc7">Media académica</text>
+  </g>
+  <path d="M600 690h120m-60-45v90" stroke="#b5894e" stroke-width="8" stroke-linecap="round"/>
+  <rect x="42" y="42" width="1116" height="716" rx="24" fill="none" stroke="#b8976b" stroke-width="3" opacity=".45"/>
+</svg>

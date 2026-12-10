@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" role="img" aria-labelledby="t d">
+  <title id="t">Espacio de encuentro ilustrado</title><desc id="d">Columnas, un arco central y banderas en una composición arquitectónica abstracta.</desc>
+  <defs>
+    <linearGradient id="g7" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b4356"/><stop offset="1" stop-color="#0d2835"/></linearGradient>
+  </defs>
+  <rect width="900" height="650" fill="#f4eee2"/>
+  <circle cx="740" cy="160" r="140" fill="#d8b884" opacity=".3"/>
+  <rect x="80" y="260" width="740" height="300" rx="18" fill="#e9dfcd"/>
+  <g fill="url(#g7)">
+    <rect x="140" y="260" width="70" height="300"/>
+    <rect x="330" y="260" width="70" height="300"/>
+    <rect x="690" y="260" width="70" height="300"/>
+  </g>
+  <path d="M250 260c0-100 90-180 200-180s200 80 200 180v200H250Z" fill="#12313f" stroke="#d8bd92" stroke-width="8"/>
+  <path d="M330 460V360c0-60 45-105 100-105s100 45 100 105v100" fill="none" stroke="#d8bd92" stroke-width="6"/>
+  <g fill="#b98b52">
+    <rect x="390" y="180" width="120" height="90" rx="6"/>
+    <path d="M390 225h120M420 180v90M480 180v90" stroke="#12313f" stroke-width="5"/>
+  </g>
+  <rect x="42" y="42" width="816" height="566" rx="22" fill="none" stroke="#b8976b" stroke-width="3" opacity=".45"/>
+</svg>
